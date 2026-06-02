@@ -1,121 +1,139 @@
-Recipeasy Privacy Policy
-Effective date: May 16, 2026
+# Recipeasy Privacy Policy
+
+Effective date: June 2, 2026
 
 Recipeasy is provided by Tiny Monkey Software. This policy explains what information Recipeasy collects, how it is used, and the choices you have.
 
-This policy is written for the current Android app. If you add advertising, analytics, subscriptions, crash reporting, or other third-party SDKs later, update this policy before releasing that version.
+## Contact
 
-Contact
-If you have questions or want to request access, correction, export, or deletion of your data, contact:
+If you have questions, suggestions or requests, please contact:
 
 tinymonkeysoftware@gmail.com
 
-Information Recipeasy Collects
+## Information Recipeasy Collects
+
 Recipeasy collects information you provide or create in the app, including:
 
-Recipes, recipe titles, descriptions, ingredients, instructions, tags, nutrition details, ratings, saved/favorite state, comments, and sharing settings.
-Product entries, product names, brands, barcodes, ingredients, nutrition details, additives, certification statuses, allergen statuses, and product photos.
-Photos you add to recipes or products.
-App preferences, including temperature unit, product language preference, and selected allergen preferences.
-Account information from Firebase Authentication. If you sign in with Google, this may include your Firebase user ID, email address, display name, and sign-in provider. If you continue as a guest, Recipeasy uses an anonymous Firebase identity.
-Technical information needed to operate sync, storage, and security, such as timestamps, document IDs, moderation status, and sync state.
+- Recipes, recipe titles, descriptions, ingredients, instructions, tags, nutrition details, ratings, saved/favorite state, comments, and sharing settings.
+- Product entries, product names, brands, barcodes, ingredients, nutrition details, additives, certification statuses, allergen statuses, and product photos.
+- Photos you add to recipes or products.
+- App preferences, including temperature unit, product language preference, and selected allergen preferences.
+- Account information from Firebase Authentication. If you sign in with Google, this may include your Firebase user ID, email address, display name, and sign-in provider. If you continue as a guest, Recipeasy uses an anonymous Firebase identity.
+- Technical information needed to operate sync, storage, and security, such as timestamps, document IDs, moderation status, and sync state.
+
 Recipeasy requests camera access so you can take recipe or product photos and scan barcodes. Camera access is used only for app features you choose to use.
 
-Local Storage
+## Local Storage
+
 Recipeasy stores recipes, products, photos, and preferences on your device so the app can work quickly and support local use.
 
 Android device backup or device transfer may include local Recipeasy data depending on your device settings and the app's backup configuration.
 
-Cloud Sync and Sharing
+## Cloud Sync and Sharing
+
 If you sign in or use a guest account with sync, Recipeasy stores your app data in Firebase services so it can be backed up, synced, and used for sharing.
 
 Recipeasy uses Firebase Firestore for app data, Firebase Storage for images, Firebase Authentication for account identity, and Firebase Cloud Functions for server-side processing.
 
 Recipes and custom products may be stored in shared Firebase collections when needed for discovery, sharing, or shared product data. Recipe visibility can be public or private. Public recipes may be visible to other signed-in Recipeasy users. Private recipes should not be intentionally shown in public discovery, but they may still be stored in Firebase for sync and backup.
 
+If you delete your account data, Recipeasy may keep recipes, product entries, and images that you intentionally made public or shared, but it will remove or anonymize owner-identifying account metadata where practical.
+
 Do not include private, sensitive, or confidential information in a recipe or product that you choose to make public or share with others.
 
-Barcode and Product Lookup
+## Barcode and Product Lookup
+
 When you scan or enter a product barcode and choose to import product details, Recipeasy may send that barcode to Open Food Facts to retrieve public product information such as product name, ingredients, nutrition, labels, allergens, and product images.
 
 Open Food Facts receives the barcode request and may process technical information associated with that request according to its own policies.
 
-Image Moderation
+## Image Moderation
+
 Photos uploaded for synced or shared recipes/products may be checked for safety using automated image moderation. Recipeasy uses local checks and Google Cloud Vision SafeSearch to help detect adult, racy, or violent images. Moderation results, such as status and reasons, may be stored with the related recipe or product.
 
-Translation and Language Detection
+## Translation and Language Detection
+
 Recipeasy may use Google Cloud Translate to detect the language of recipe text and translate recipe titles, descriptions, or instructions when needed for app features.
 
-Allergen and Dietary Preferences
+## Allergen and Dietary Preferences
+
 Allergen preferences and allergen statuses can reveal health or dietary information. Recipeasy uses this information to personalize product and recipe warnings, filtering, and display. These preferences are stored locally and may be synced to Firebase if you use a signed-in or guest synced account.
 
 Avoid making recipes or products public if they contain sensitive personal health details you do not want others to see.
 
-How Recipeasy Uses Information
+## How Recipeasy Uses Information
+
 Recipeasy uses collected information to:
 
-Save, edit, display, and organize recipes and products.
-Sync your data across app sessions and devices.
-Support guest accounts and Google Sign-In.
-Import product data from barcodes.
-Store and display recipe/product photos.
-Share recipes and show public recipe discovery content.
-Apply allergen, dietary, nutrition, and language preferences.
-Moderate uploaded images.
-Translate recipe content.
-Maintain app security, permissions, and data integrity.
-Third-Party Services
+- Save, edit, display, and organize recipes and products.
+- Sync your data across app sessions and devices.
+- Support guest accounts and Google Sign-In.
+- Import product data from barcodes.
+- Store and display recipe/product photos.
+- Share recipes and show public recipe discovery content.
+- Apply allergen, dietary, nutrition, and language preferences.
+- Moderate uploaded images.
+- Translate recipe content.
+- Maintain app security, permissions, and data integrity.
+
+## Third-Party Services
+
 Recipeasy currently uses these third-party services:
 
-Google Firebase Authentication
-Google Firebase Firestore
-Google Firebase Storage
-Google Firebase Cloud Functions
-Google Cloud Vision
-Google Cloud Translate
-Google Sign-In / Android Credential Manager
-Google ML Kit barcode scanning and text recognition
-Open Food Facts
+- Google Firebase Authentication
+- Google Firebase Firestore
+- Google Firebase Storage
+- Google Firebase Cloud Functions
+- Google Cloud Vision
+- Google Cloud Translate
+- Google Sign-In / Android Credential Manager
+- Google ML Kit barcode scanning and text recognition
+- Open Food Facts
+
 Recipeasy does not currently include advertising SDKs, AdMob, Firebase Analytics, or Firebase Crashlytics.
 
-Data Sharing
+## Data Sharing
+
 Recipeasy shares data with service providers only as needed to run app features, such as cloud sync, authentication, image storage, translation, moderation, and product lookup.
 
 Recipeasy may make content visible to other users when you use public or sharing features. Public recipes, shared recipes, public custom products, ratings, favorites, and aggregated ingredient option data may be used to support discovery, ranking, and shared app features.
 
 Recipeasy does not sell your personal information.
 
-Security
+## Security
+
 Recipeasy uses Firebase security rules, Firebase Authentication, and encrypted network connections to help protect data in transit and restrict access. No method of storage or transmission is completely secure, so Recipeasy cannot guarantee absolute security.
 
-Data Retention
+## Data Retention
+
 Recipeasy keeps local data on your device until you delete it, clear app data, uninstall the app, or replace it through account sync.
 
-Recipeasy keeps synced cloud data while your account exists or while it is needed to provide app features. Public or shared content may remain available until deleted or made private. Some aggregated or derived data, such as public recipe engagement counts, moderation metadata, or option counts, may remain in non-personal or aggregated form after individual actions change.
+Recipeasy keeps synced cloud data while your account exists or while it is needed to provide app features. Public or shared content may remain available until deleted or made private. When account deletion is requested, Recipeasy removes user-scoped synced data and account profile data, and may keep public/shared recipes, products, and related images with owner-identifying metadata removed or anonymized. Some aggregated or derived data, such as public recipe engagement counts, moderation metadata, or option counts, may remain in non-personal or aggregated form after individual actions change.
 
-Your Choices
+## Your Choices
+
 You can:
 
-Use Recipeasy offline/local-only where the app offers that option.
-Use a guest account or Google Sign-In.
-Change allergen, language, and unit preferences in settings.
-Change recipe visibility between public and private where the app offers that option.
-Delete local data by deleting app content, clearing app data, or uninstalling the app.
-Request deletion of your synced account data using the contact method above.
-Account and Data Deletion
-You can request deletion of your Recipeasy account data by contacting:
+- Use Recipeasy offline/local-only where the app offers that option.
+- Use a guest account or Google Sign-In.
+- Change allergen, language, and unit preferences in settings.
+- Delete local data by deleting app content, clearing app data, or uninstalling the app.
+- Delete your account data from the in-app settings when you are signed in.
 
-tinymonkeysoftware@gmail.com
+## Account and Data Deletion
 
-Deletion requests should include enough information to identify the account, such as the email address used for Google Sign-In or the Firebase guest account identifier if available.
+You can delete your Recipeasy account data from the in-app settings. This removes local data on the device and deletes or anonymizes synced account data according to this policy.
 
-When your account data is deleted, Recipeasy will delete or anonymize personal account data and user-scoped synced content unless retention is required for security, legal, abuse-prevention, or operational reasons. Content you intentionally made public or shared may need to be removed separately if it has been copied, cached, or used in aggregated app features.
+When your account data is deleted, Recipeasy will delete or anonymize personal account data and user-scoped synced content unless retention is required for security, legal, abuse-prevention, or operational reasons. Private synced content is deleted. Content you intentionally made public or shared, including related images, may remain available, but owner-identifying account metadata is removed or anonymized where practical. Public content may still need to be removed separately if it has been copied, cached, or used in aggregated app features.
 
-Children's Privacy
+## Children's Privacy
+
 Recipeasy is not intended for children under 13, and Recipeasy does not knowingly collect personal information from children under 13. If you believe a child provided personal information, contact us so we can take appropriate action.
 
-International Processing
+## International Processing
+
 Recipeasy and its service providers may process information in countries other than the country where you live. These countries may have different data protection laws.
 
-Changes to This Policy
+## Changes to This Policy
+
 Recipeasy may update this policy when the app changes. The updated version will be posted with a new effective date.
